@@ -24,20 +24,24 @@ Open http://localhost:4200 in a browser. To generate the production build, run `
 
 3. **How long, in hours, did it take you to complete this assignment?**
 
-Approximately 1 hour of active project work with AI assistance, including setup, review, revisions and testing (rough estimate; time was not separately tracked).
+5 hours
 
 4. **What online resources did you consult when completing this assignment? List specific URLs, and cite example queries given to any AI tools.**
 
-The assignment starter repository and the following resources were used or referenced during development, including through AI assistance:
+Starter GitHub repository, course instructions and documentation/links provided on Canvas:
 
-- A5 starter and README template: https://github.com/travislindenreid/a5
-- Angular documentation: https://angular.dev/
-- Open-Meteo forecast documentation: https://open-meteo.com/en/docs
-- Open-Meteo geocoding documentation: https://open-meteo.com/en/docs/geocoding-api
-- Open-Meteo project: https://github.com/open-meteo/open-meteo
-- Fonts: https://fonts.google.com/specimen/DM+Sans and https://fonts.google.com/specimen/Playfair+Display
+- https://github.com/travislindenreid/a5
+- https://canvas.eee.uci.edu/courses/85916/pages/resources
+- https://angular.dev/
+- https://nodejs.org/en/
+- https://open-meteo.com/en/docs
+- https://open-meteo.com/en/docs/geocoding-api
+- https://github.com/open-meteo/open-meteo
+- https://fonts.google.com/specimen/DM+Sans
+- https://fonts.google.com/specimen/Playfair+Display
+- https://developer.chrome.com/docs/devtools/device-mode
 
-I used ChatGPT to brainstorm the project, generate the initial Angular source code and styling, implement additional features, and help prepare the README. Example prompts included the full A5 assignment instructions followed by "I want build an amaaaazing amazing good peoject that I get the full credit", and "ok do it all" in response to a proposal to add custom destination illustrations, an interactive temperature chart, a smart packing list, activity-specific recommendations and API reliability improvements. I ran the project locally, reviewed its interface, shared screenshots to evaluate the design, requested improvements and personally tested the resulting functionality.
+I used the course instructions, starter code, and ChatGPT for implementation assistance, debugging, interface design, and documentation. ChatGPT helped generate the initial project code and subsequent feature updates, which I reviewed and tested locally. Example AI prompts included the A5 assignment instructions followed by "I want build an amaaaazing amazing good peoject that I get the full credit", and "ok do it all" in response to the proposed improvements (interactive temperature chart, smart packing checklist, activity preferences, destination illustrations and reliability improvements).
 
 5. **What classmates or other individuals did you consult as part of this assignment? What did you discuss?**
 
