@@ -1,48 +1,55 @@
 # A5 — Daytrip: Smart Escape Planner
 
 ## Authors
-Names: Sana Kimiagar [confirm whether working individually]
+Names: Sana Kimiagar (individual submission)
 
-Emails: [Add your student email before submission]
+Emails: skimiaga@uci.edu
 
 ## Project Basics
+
 1. **What framework(s) did you use?**
 
-Angular 19 with TypeScript, standalone components, Angular Router, and template-driven forms. Custom HTML and CSS provide the interface, including original SVG landscape illustrations. The application uses the Open-Meteo geocoding and forecast APIs and browser localStorage for persistent plans, saved destinations and display preferences.
+Angular 19 with TypeScript, standalone components, Angular Router, and template-driven forms. The interface uses custom HTML, CSS and SVG illustrations and charts. The app uses the Open-Meteo forecast and geocoding APIs and browser localStorage.
 
-2. **How can we run your app?**
+2. **How can we run your app? Let us know any packages that need to be installed, what folder to start in, and either what file to open or what command(s) to run.**
 
-Extract the archive and open a terminal in the project root (the folder containing `package.json`). Use Node.js 22 LTS (22.12 or later), then run:
+Extract the project ZIP and open a terminal in the project root (the folder containing package.json). Node.js 22 LTS (22.12 or later) is recommended.
 
 ```sh
 npm install
 npm start
 ```
 
-Open http://localhost:4200. To build a production version, run `npm run build`. No API keys, backend, or accounts are required. An internet connection is needed for live city search, weather and Google Fonts. The footer contains an explicitly labeled sample forecast mode for offline testing; the search still requires internet. Return to live mode for the API portion of the demo. Browser storage is specific to the browser/origin, not cloud synchronization.
+Open http://localhost:4200 in a browser. To generate the production build, run `npm run build`. The project does not require API keys, a backend or an account. Internet access is needed for live forecasts, city search and Google Fonts. The footer also offers an explicitly labeled sample forecast mode for offline demonstrations; city search still requires internet access. Data is saved locally to the browser and origin.
 
 3. **How long, in hours, did it take you to complete this assignment?**
 
-[Replace with your actual total time, including testing and revisions.]
+Approximately 1 hour of active project work with AI assistance, including setup, review, revisions and testing (rough estimate; time was not separately tracked).
 
 4. **What online resources did you consult when completing this assignment? List specific URLs, and cite example queries given to any AI tools.**
 
+The assignment starter repository and the following resources were used or referenced during development, including through AI assistance:
+
 - A5 starter and README template: https://github.com/travislindenreid/a5
+- Angular documentation: https://angular.dev/
 - Open-Meteo forecast documentation: https://open-meteo.com/en/docs
 - Open-Meteo geocoding documentation: https://open-meteo.com/en/docs/geocoding-api
-- Open-Meteo project (API details and CORS): https://github.com/open-meteo/open-meteo
-- Google Fonts used in the stylesheet: https://fonts.google.com/specimen/DM+Sans and https://fonts.google.com/specimen/Playfair+Display
-- AI assistance: ChatGPT was used to propose the Daytrip concept, generate initial Angular source and CSS, and draft this README. Example prompt: the A5 assignment instructions followed by “I want build an amaaaazing amazing good peoject that I get the full credit”. [Add any later prompts, resources, and how you reviewed/modified the output. Follow the course's AI policy.]
+- Open-Meteo project: https://github.com/open-meteo/open-meteo
+- Fonts: https://fonts.google.com/specimen/DM+Sans and https://fonts.google.com/specimen/Playfair+Display
+
+I used ChatGPT to brainstorm the project, generate the initial Angular source code and styling, implement additional features, and help prepare the README. Example prompts included the full A5 assignment instructions followed by "I want build an amaaaazing amazing good peoject that I get the full credit", and "ok do it all" in response to a proposal to add custom destination illustrations, an interactive temperature chart, a smart packing list, activity-specific recommendations and API reliability improvements. I ran the project locally, reviewed its interface, shared screenshots to evaluate the design, requested improvements and personally tested the resulting functionality.
 
 5. **What classmates or other individuals did you consult as part of this assignment? What did you discuss?**
 
-[Replace with your actual consultations, or state that you did not consult classmates or other individuals if true.]
+I completed this assignment individually and did not consult classmates or other individuals. I used AI assistance as described above.
 
 ## Requirements
 ### Overall
+
 6. **How many assignment points do you believe you completed?**
 
-Target self-assessment (verify after running and testing): 12/10, excluding the competitive top-10% bonus.
+12/10 (including the two rubric bonus points, excluding the competitive top-10% bonus).
+
 - 1/1 Styling
 - 1/1 Re-used Component
 - 1/1 Multiple pages
@@ -51,44 +58,50 @@ Target self-assessment (verify after running and testing): 12/10, excluding the 
 - 2/2 Use of design/accessibility principle (1 base + 1 bonus)
 - 2/2 Overall compelling submission (1 base + 1 bonus)
 
-The final grade depends on course staff assessment; the competitive bonus is not guaranteed.
+I believe Daytrip goes beyond the minimum requirements because the live forecasts, personalized activity scores, interactive temperature visualization and persistent trip and packing tools work together as a complete planning experience. The competitive top-10% bonus is determined by course staff.
 
 ### Part 1: Styling
-7. **Describe the styling you applied.**
 
-Daytrip uses Playfair Display for editorial headings and DM Sans for interface copy, with Georgia and Arial fallbacks. Its cream, sage and forest-green palette evokes the outdoors, and warm gold accents distinguish weather icons and illustrations. I used rounded panels, custom button states, spacious CSS Grid layouts, subtle shadows, and original SVG landscapes instead of default Angular or Bootstrap styling. These choices form a consistent visual identity throughout all three pages; the repeated score strips and cards establish a predictable information hierarchy.
+7. **In a couple of sentences, describe what styling you applied to your app to differentiate it from your framework's default components. Make sure to point out your colors, font, and other CSS property.**
+
+Daytrip uses Playfair Display for editorial headings and DM Sans for interface copy, along with a cream, sage and forest-green color scheme and warm gold accents. Custom CSS Grid layouts, rounded panels, consistent spacing, subtle shadows, custom button states, and original SVG mountain, coastal, desert and city illustrations give the site a cohesive outdoor-travel identity rather than a default framework appearance.
 
 ### Part 2: Basic features
+
 8. **Describe your reusable components.**
 
-`HeaderComponent` is shared across every routed page. It provides navigation, trip counts and persistent temperature/high-contrast controls. `DestinationCard` is rendered for each of six curated destinations, receives its place and forecast as inputs, and emits an event when a user opens its forecast. The shared `Store` and `WeatherApi` services centralize state and network access across pages.
+HeaderComponent is shared across all three routed pages, providing navigation, the trip count and persistent display controls. DestinationCard is reused for six curated locations and receives place and forecast data as inputs, with an event emitted when the forecast is opened. WeatherChart encapsulates the interactive seven-day temperature visualization. The shared Store and WeatherApi services centralize persistent state and API requests.
 
 9. **Describe your pages.**
 
-Explore (`/explore`) provides worldwide city search, a seven-day interactive forecast, a recommended day, and curated Southern California destination cards. Compare (`/compare`) shows three locations on a selected date, compares weather metrics and highlights the highest comfort score. My Trips (`/planner`) supports building a personalized trip list with dates, activities, notes, completion state, editing and deletion, and also lists saved destinations. The shared navigation makes the pages reachable from one another.
+Explore (/explore) provides worldwide city search, seven-day forecasts, activity-specific best-day recommendations, an interactive high/low temperature chart and six curated Southern California destination cards. Compare (/compare) lets users compare three locations on a selected date and highlights the highest activity-specific comfort score. My Trips (/planner) organizes trips, activities, dates, notes, saved destinations and smart packing checklists, with options to edit, complete, filter and delete trips. Shared navigation connects all three pages.
 
 10. **Describe your interactive features.**
 
-Users can search for cities, choose search results, select a forecast day, sort destinations, save or unsave locations, change comparison destinations and date, and transfer a selected date into the trip form. The planner supports adding, editing, completing, filtering and deleting trips. Users can switch between Celsius and Fahrenheit and enable high-contrast mode. The application provides loading, empty and error states, and refresh controls rather than leaving users with blank screens during network failures.
+Users can search for cities, select a search result, choose a forecast day using either the day cards or the chart, sort destinations, save or unsave places, choose an activity preference and compare destinations and dates. The planner supports adding, editing, completing, filtering and deleting trips, and users can generate or refresh personalized packing suggestions, check off items and view packing progress. Users can also switch temperature units and enable high-contrast mode. Loading, empty and error states provide clear feedback during network requests and user actions.
 
 ### Part 3: Advanced feature
-11. **What advanced feature did your app implement? How does it meaningfully impact the user experience?**
 
-The primary advanced feature uses two live Open-Meteo APIs. The geocoding endpoint accepts a user-entered place name and returns matching cities with coordinates. The forecast endpoint then requests seven days of temperature highs and lows, precipitation probability, weather codes, wind speed, sunrise and sunset for a selected latitude/longitude in that destination's local timezone. The comparison page requests forecasts for multiple locations concurrently, and a five-minute in-memory cache avoids redundant requests. Daytrip transforms raw forecast data into a transparent outdoor comfort score: precipitation, temperatures far from 72°F, strong wind and selected adverse conditions lower the score. The score is a preference heuristic, not a safety rating. This helps users compare dates and locations, then convert a promising forecast into a concrete trip. Browser localStorage additionally preserves full JSON trip records, saved places, temperature units, and high-contrast settings across refreshes. Sample forecasts are explicitly labeled fictional and never presented as live data.
+11. **What advanced feature did your app implement? In about a paragraph, describe the feature, making sure to justify how it meaningfully impacts the user experience.**
+
+Daytrip combines two live public APIs with persistent, structured user data. Open-Meteo's geocoding endpoint accepts a city name and returns matching destinations with coordinates; its forecast endpoint uses latitude, longitude and multiple parameters to retrieve seven days of high and low temperatures, precipitation probability, weather codes, wind speed, sunrise and sunset in the destination's local timezone. The app requests multiple locations' forecasts, caches them for five minutes, deduplicates simultaneous requests and retries transient failures. Rather than simply displaying raw weather information, Daytrip calculates outdoor comfort scores using activity-specific temperature and wind preferences for hiking, beach days, sightseeing, picnics and general outdoor activities. The scores help users select a suitable destination and date; they are preference heuristics, not safety ratings. The planner then uses the activity and forecast for the actual trip date to generate practical packing suggestions, with a clearly labeled general fallback when a forecast is unavailable or the date lies outside the forecast window. Full JSON trip records, checked packing items, saved destinations, activity preferences, temperature units and contrast settings persist in browser localStorage across refreshes. These features connect discovery, decision-making and preparation in one workflow.
 
 ### Part 4: Design & accessibility
-12. **Describe the design or accessibility principles, why they matter, and how they are demonstrated.**
 
-**Responsive design:** Trip planning happens both at a desk and on a phone, so the interface adapts rather than shrinking a desktop layout. CSS Grid arranges destination cards in three columns on wide displays, two on tablets, and one on phones. The forecast panel, comparison controls, and trip form stack at smaller breakpoints; the navigation moves to its own row, and the forecast day selector wraps into multiple rows. This keeps important actions reachable without horizontal page scrolling and makes the site useful during travel as well as during planning.
+12. **In about a paragraph, describe the design or accessibility principle that your app demonstrates, making sure to justify both WHY that principle mattered to prioritize for your app specifically, and HOW that principle is demonstrated in your app's functionality.**
 
-**Accessibility:** Weather and planning information must be understandable to users who have low vision, use a keyboard, or rely on a screen reader. Daytrip includes a persistent high-contrast mode, visible focus indicators, a keyboard-accessible skip-to-content link, labeled form controls, accessible names for icon-only save buttons, aria-pressed states for selected forecast days and toggles, and live announcements when trips or saved destinations change. Weather conditions and rain chances are conveyed through text and numbers as well as icons or color; decorative illustrations are hidden from assistive technology. The CSS also honors reduced-motion preferences. These features offer alternative ways to use the same functions instead of making color, icons or a mouse mandatory. Test with keyboard navigation and a screen reader before submitting.
+**Responsive design:** A travel planner should be useful both at a desk and on a phone while preparing for or taking a trip. CSS Grid arranges destination cards in three columns on wide displays, two on tablets and one on phones. Forecast panels, comparison controls and the trip form stack on smaller screens; navigation moves to its own row, forecast-day buttons wrap and packing checklist items switch to a single column. This preserves a readable hierarchy and makes important actions reachable without relying on a wide desktop screen.
+
+**Accessibility:** Weather and trip information should not depend on color perception, fine visual detail or mouse interaction. Daytrip provides a persistent high-contrast mode, visible keyboard focus indicators, a skip-to-content link, labeled forms, accessible names for icon-only buttons, aria-pressed states for forecast and preference toggles, and live status announcements. The temperature chart includes keyboard-accessible date buttons with high and low temperatures in text, rather than requiring users to interpret colored lines. Weather conditions and scores are also displayed as text and numbers, decorative SVG illustrations are hidden from assistive technology, and reduced-motion preferences are respected. These features support users with low vision and people who navigate with a keyboard or assistive technology.
+
+## Testing
+
+I successfully ran the production build using `npm run build` and started the Angular development server. I personally tested live weather forecasts, destination comparison, trip creation, high-contrast mode, worldwide city search, the interactive temperature chart, activity preferences, the smart packing checklist, data persistence after refreshing, mobile responsiveness, keyboard accessibility, and editing and deleting trips.
 
 ## Data and limitations
-Weather data from Open-Meteo (https://open-meteo.com/). Forecasts are estimates and are not travel safety advice. No account is required; saved data is kept in localStorage and is not synchronized across devices. Sample mode is a development/demo convenience, not actual weather. The design includes original SVG artwork, not photographs of specific destinations.
+
+Weather data is provided by Open-Meteo (https://open-meteo.com/). Forecasts are estimates, and outdoor comfort scores are not travel safety advice. Packing recommendations are general suggestions, not a comprehensive safety equipment list. Sample forecast mode is explicitly labeled fictional. Saved data remains in the current browser and is not synchronized across devices. The destination art is original SVG illustration rather than photographs.
 
 ## Demo
-See `DEMO_GUIDE.txt` for a suggested walkthrough. Add your recorded demo video to this folder before creating the final Canvas ZIP. [Add actual video name and timestamps after recording.]
 
-## Final polish updates
-
-The destination cards now use different original SVG scenes for mountain, beach, desert and city destinations, with consistent heights and a clearer hero caption. The reusable `WeatherChart` component displays high and low temperature trends using SVG, labeled keyboard-accessible day buttons, a selected-date indicator and text values. Selecting a chart day updates the detailed forecast. Both Explore and Compare offer a persistent activity preference (general, hiking, beach, sightseeing or picnic), which changes temperature and wind targets used to rank forecasts. The planner automatically generates a smart packing checklist using the trip activity and the forecast on the actual trip date, with a clearly labeled general fallback when no matching forecast is available. Users can check off items, refresh suggestions and retain checked items that still apply; packing data is saved alongside each trip in localStorage. API requests now retry transient network/server failures, deduplicate simultaneous forecast requests and load curated locations in small batches. AI assistance also generated these improvements in response to the prompt “ok do it all” after the proposed upgrades; verify the functionality and update the README with actual testing and contributions before submission.
+The demonstration covers the three pages, live weather search and comparison, activity-specific scoring, interactive temperature chart, trip creation, smart packing checklist, persistence after refresh, responsive layout and high-contrast accessibility. See DEMO_GUIDE.txt for the suggested walkthrough. The demo recording is to be included in the final Canvas submission ZIP.
