@@ -41,7 +41,13 @@ Starter GitHub repository, course instructions and documentation/links provided 
 - https://fonts.google.com/specimen/Playfair+Display
 - https://developer.chrome.com/docs/devtools/device-mode
 
-I used the course instructions, starter code, and ChatGPT for implementation assistance, debugging, interface design, and documentation. ChatGPT helped generate the initial project code and subsequent feature updates, which I reviewed and tested locally. Example AI prompts included the A5 assignment instructions followed by "I want build an amaaaazing amazing good peoject that I get the full credit", and "ok do it all" in response to the proposed improvements (interactive temperature chart, smart packing checklist, activity preferences, destination illustrations and reliability improvements).
+I used the course instructions, starter code, and ChatGPT for implementation assistance, debugging, interface design, and documentation. ChatGPT helped generate the initial project code and subsequent feature updates, which I reviewed and tested locally. Examples of requests made to ChatGPT (paraphrased for clarity):
+
+- Design a new Angular web application that meets the A5 assignment requirements and addresses the extra-credit criteria.
+- Review screenshots of the running application and identify opportunities to improve its design, usability and functionality.
+- Enhance the existing application with distinct destination illustrations, an interactive temperature chart, activity-specific weather recommendations, a persistent smart packing checklist and improved API error handling.
+- Help set up the GitHub repository and integrate the project updates.
+- Review the README against the assignment template and update the technical explanations and testing documentation.
 
 5. **What classmates or other individuals did you consult as part of this assignment? What did you discuss?**
 
