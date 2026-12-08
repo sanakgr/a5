@@ -26,3 +26,5 @@ Canvas checklist:
 [ ] Complete README personal fields and ensure the README accurately describes your own work and AI assistance.
 [ ] Include demo video in final ZIP; don't include node_modules, .angular, .git, or dist.
 [ ] Submit ZIP on Canvas and complete the group/individual evaluation when available.
+
+Updated features to demonstrate: switch activity from Hiking to Beach day and observe the ranking change; select a day in the temperature chart; show distinct coastal/desert/city/mountain illustrations; create a trip using a date within the seven-day forecast, expand Smart packing list, check two items, refresh the browser and confirm the check marks remain. Try a date outside the seven-day forecast and verify the general fallback label. Test the new controls at mobile width.
