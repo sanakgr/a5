@@ -41,7 +41,7 @@ Starter GitHub repository, course instructions and documentation/links provided 
 - https://fonts.google.com/specimen/Playfair+Display
 - https://developer.chrome.com/docs/devtools/device-mode
 
-I used the course instructions, starter code, and ChatGPT for implementation assistance, debugging, interface design, and documentation. ChatGPT helped generate the initial project code and subsequent feature updates, which I reviewed and tested locally. Examples of requests made to ChatGPT (paraphrased for clarity):
+I used the course instructions, starter code, and ChatGPT for implementation assistance, debugging, interface design, and documentation. I received substantial AI coding assistance with the initial Angular implementation and subsequent feature development, and I reviewed and tested the application locally. Examples of requests made to ChatGPT (paraphrased for clarity):
 
 - Design a new Angular web application that meets the A5 assignment requirements and addresses the extra-credit criteria.
 - Review screenshots of the running application and identify opportunities to improve its design, usability and functionality.
