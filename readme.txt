@@ -41,13 +41,20 @@ Starter GitHub repository, course instructions and documentation/links provided 
 - https://fonts.google.com/specimen/Playfair+Display
 - https://developer.chrome.com/docs/devtools/device-mode
 
-I used the course instructions, starter code, and ChatGPT for implementation assistance, debugging, interface design, and documentation. AI coding assistance included drafting the initial Angular implementation and subsequent feature updates. I reviewed and tested the application locally. Examples of requests made to ChatGPT (paraphrased for clarity):
+I used the course instructions, starter code, and ChatGPT for implementation assistance, debugging, interface design, and documentation. AI coding assistance included drafting the initial Angular implementation and subsequent feature updates. I reviewed and tested the application locally. 
 
-- Design a new Angular web application that meets the A5 assignment requirements and addresses the extra-credit criteria.
-- Review screenshots of the running application and identify opportunities to improve its design, usability and functionality.
-- Enhance the existing application with distinct destination illustrations, an interactive temperature chart, activity-specific weather recommendations, a persistent smart packing checklist and improved API error handling.
-- Help set up the GitHub repository and integrate the project updates.
-- Review the README against the assignment template and update the technical explanations and testing documentation.
+Examples of my requests to ChatGPT (paraphrased and separated by topic for clarity):
+
+- Can you help me come up with a creative Angular project that meets the assignment requirements?
+- Can you help me set up the project and connect it to my GitHub repository?
+- Can you review these screenshots and suggest ways to improve the interface?
+- Can we make the destination illustrations different for beaches, mountains, deserts, and cities?
+- Can you help add an interactive chart for the seven-day weather forecast?
+- How can we make the weather recommendations more useful for different outdoor activities?
+- Can we add a packing checklist that uses the weather forecast and saves the checked items?
+- Can you help improve the app's error handling when a weather forecast fails to load?
+- Does this terminal output show that the Angular production build completed successfully?
+- Can you check the README against the assignment instructions and help me complete the required answers?
 
 5. **What classmates or other individuals did you consult as part of this assignment? What did you discuss?**
 
