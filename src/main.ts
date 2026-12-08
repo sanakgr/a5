@@ -1,0 +1,11 @@
+import { Component, inject } from '@angular/core';
+import { bootstrapApplication } from '@angular/platform-browser';
+import { provideRouter, RouterOutlet, withInMemoryScrolling } from '@angular/router';
+import { HeaderComponent } from './app/header';
+import { ExplorePage } from './app/explore';
+import { ComparePage } from './app/compare';
+import { PlannerPage } from './app/planner';
+import { Store } from './app/data';
+@Component({selector:'app-root',standalone:true,imports:[RouterOutlet,HeaderComponent],template:`<div class="app" [class.high-contrast]="store.contrast()"><a href="#main" class="skip-link" (click)="skip($event)">Skip to content</a><app-header/><main id="main" tabindex="-1">@if(store.sample()){<div class="sample-banner" role="status">Sample mode: fictional forecast data, not live weather. <button (click)="toggleSample()">Return to live</button></div>}<router-outlet/></main><footer><div class="footer-inner"><div><b class="brand footer-brand">✳ daytrip.</b><p>Made for the little escapes in life.</p></div><div class="footer-right"><span>Weather data: <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a></span><button class="link-button" (click)="toggleSample()">{{store.sample()?'Use live data':'Try sample forecast mode'}}</button><span>Forecasts are estimates, not travel safety advice.</span></div></div></footer><div class="notice" role="status" aria-live="polite" [class.notice-visible]="store.notice()">{{store.notice()}} @if(store.notice()){<button type="button" aria-label="Dismiss message" (click)="store.notice.set('')">×</button>}</div></div>`})
+class App {store=inject(Store);skip(event:Event){event.preventDefault();document.getElementById('main')?.focus();}toggleSample(){this.store.toggleSample();window.location.reload();}}
+bootstrapApplication(App,{providers:[provideRouter([{path:'explore',component:ExplorePage,title:'Explore | Daytrip'},{path:'compare',component:ComparePage,title:'Compare | Daytrip'},{path:'planner',component:PlannerPage,title:'My trips | Daytrip'},{path:'',redirectTo:'explore',pathMatch:'full'},{path:'**',redirectTo:'explore'}],withInMemoryScrolling({scrollPositionRestoration:'top'}))]}).catch(console.error);
