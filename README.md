@@ -43,18 +43,13 @@ Starter GitHub repository, course instructions and documentation/links provided 
 
 I used the course instructions, starter code, and ChatGPT for implementation assistance, debugging, interface design, and documentation. AI coding assistance included drafting the initial Angular implementation and subsequent feature updates. I reviewed and tested the application locally. 
 
-Examples of my requests to ChatGPT (paraphrased and separated by topic for clarity):
+Examples of my requests to ChatGPT (paraphrased for clarity):
 
-- Can you help me come up with a creative Angular project that meets the assignment requirements?
-- Can you help me set up the project and connect it to my GitHub repository?
-- Can you review these screenshots and suggest ways to improve the interface?
-- Can we make the destination illustrations different for beaches, mountains, deserts, and cities?
-- Can you help add an interactive chart for the seven-day weather forecast?
-- How can we make the weather recommendations more useful for different outdoor activities?
-- Can we add a packing checklist that uses the weather forecast and saves the checked items?
-- Can you help improve the app's error handling when a weather forecast fails to load?
-- Does this terminal output show that the Angular production build completed successfully?
-- Can you check the README against the assignment instructions and help me complete the required answers?
+- Can you help me develop a creative Angular application based on the assignment requirements?
+- How can I improve the application's design and user experience?
+- Can you help me implement the additional features we discussed?
+- Can you help me review and test the application?
+- Can you help me complete the README based on the assignment instructions?
 
 5. **What classmates or other individuals did you consult as part of this assignment? What did you discuss?**
 
